@@ -1,5 +1,5 @@
 ### Index
-- Home
+- [Home](https://github.com/developarts/tablepress_chartjs/wiki)
 - Introduction
 
 ### Parameters Reference
