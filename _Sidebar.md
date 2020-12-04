@@ -1,5 +1,4 @@
-### Index
-- [Home](https://github.com/developarts/tablepress_chartjs/wiki)
+### [Home](https://github.com/developarts/tablepress_chartjs/wiki)
 - Introduction
 - Install
 - Project Road
