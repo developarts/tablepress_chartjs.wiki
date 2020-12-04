@@ -1,6 +1,9 @@
 ### Index
 - [Home](https://github.com/developarts/tablepress_chartjs/wiki)
 - Introduction
+- Install
+- Project Road
+- Credits
 
 ### Parameters Reference
  - [`id`](#param_id)
